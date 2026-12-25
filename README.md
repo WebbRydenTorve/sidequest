@@ -156,3 +156,24 @@ This project is licensed under the [LGPL-3.0-or-later](LICENSE.md) license.
 ---
 
 Made with ❤️ by [Lucas Merencia](https://github.com/merencia) and [Giovani Guizzo](https://github.com/GiovaniGuizzo)
+
+
+---
+
+Thanks for making it to the bottom of the README! 🙌
+
+If sidequest helped you or your team:
+
+- ⭐ Star this repo — it's the single biggest way to show support
+- 🐛 Report bugs — we read every issue
+- 💡 Share ideas — discussions are open to everyone
+- 🤝 Contribute — we welcome PRs from all skill levels
+- 💜 Sponsor — keep this project sustainable
+
+Crafted with ❤️ by the WebbRydenTorve/sidequest community.
+
+[![Last commit](https://img.shields.io/github/last-commit/WebbRydenTorve/sidequest)](https://github.com/WebbRydenTorve/sidequest/commits/main)
+[![Open issues](https://img.shields.io/github/issues/WebbRydenTorve/sidequest)](https://github.com/WebbRydenTorve/sidequest/issues)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](https://opensource.org/licenses/MIT)
+
+Made with coffee, curiosity, and way too many late nights. 🌙
