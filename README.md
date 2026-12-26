@@ -177,3 +177,24 @@ Crafted with ❤️ by the WebbRydenTorve/sidequest community.
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 Made with coffee, curiosity, and way too many late nights. 🌙
+
+
+## Docker
+
+### Build the image
+```bash
+docker build -t WebbRydenTorve/sidequest:latest .
+```
+
+### Run locally
+```bash
+docker run -p 8080:8080 \
+  -e DATABASE_URL=jdbc:sqlite:/data/sidequest.db \
+  -v $(pwd)/data:/data \
+  WebbRydenTorve/sidequest:latest
+```
+
+### Docker Compose (includes Postgres)
+```bash
+docker-compose up -d
+```
